@@ -14,9 +14,23 @@ export default function About() {
             Fahad Shoukat
           </h1>
 
-          <p className="mt-8 text-xl leading-relaxed">
-            {"In the AI era, legacy systems and disconnected functions kill speed and progress. I help businesses bridge the gap between technology and revenue to deliver faster alignment, reliable AI, and compounding growth."}
-          </p>
+          <div className="mt-8 space-y-6 text-xl leading-relaxed">
+            <p>
+              I help startups and enterprises build sales operations that produce reliable pipeline, forecasts, and deal velocity.
+            </p>
+            <p>
+              Most sales ops work treats process and tools as separate from how the product works and how technical buyers evaluate it. That creates friction that shows up in slow deals and numbers leadership cannot trust. I design the systems and handoffs that connect sales, product, and engineering so execution holds up.
+            </p>
+            <p>
+              My background is technical and operational. Electrical engineering degree, early engineering roles, technical sales to companies including Google and Tesla, enterprise consulting, product and operations leadership at growth-stage companies, scaling operations at a private markets platform, and revenue operations leadership.
+            </p>
+            <p>
+              That combination means the sales systems account for technical reality instead of layering generic process on top.
+            </p>
+            <p>
+              I also write on the practical side of systems and execution.
+            </p>
+          </div>
 
           <div className="mt-8 flex gap-6 text-muted">
             <Link
