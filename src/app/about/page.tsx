@@ -16,16 +16,16 @@ export default function About() {
 
           <div className="mt-8 space-y-6 text-xl leading-relaxed">
             <p>
-              I help startups and enterprises build sales operations that produce reliable pipeline, forecasts, and deal velocity.
+              Most operations work treats process and tools as separate from how the product works and how technical buyers evaluate it. Creating friction that shows up in slow deals and numbers leadership cannot trust.
             </p>
             <p>
-              Most sales ops work treats process and tools as separate from how the product works and how technical buyers evaluate it. That creates friction that shows up in slow deals and numbers leadership cannot trust. I design the systems and handoffs that connect sales, product, and engineering so execution holds up.
+              I help startups and enterprises build company and sales operations with systems and handoffs that connect sales, product, and engineering so execution holds up.
             </p>
             <p>
-              My background is technical and operational. Electrical engineering degree, early engineering roles, technical sales to companies including Google and Tesla, enterprise consulting, product and operations leadership at growth-stage companies, scaling operations at a private markets platform, and revenue operations leadership.
+              My background is sales, technical, and operational. Electrical engineering degree, early engineering roles, technical sales to companies including Google and Tesla, enterprise consulting, product and operations leadership at growth-stage companies.
             </p>
             <p>
-              That combination means the sales systems account for technical reality instead of layering generic process on top.
+              My unique combination means the operations and systems account for technical reality instead of layering generic process on top.
             </p>
             <p>
               I also write on the practical side of systems and execution.
