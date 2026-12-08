@@ -33,25 +33,20 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Deployment
 
-### GitHub Pages
+The site is a static Next.js export, served by a Cloudflare Worker from `out/`.
 
-This project is automatically deployed to GitHub Pages via GitHub Actions. The deployment workflow runs on every push to the `main` branch.
+**Live site:** [https://fahadshoukat.com](https://fahadshoukat.com)
 
-**Status:** ![Deploy Status](https://github.com/fahadshoukat/fahadwebsite/actions/workflows/deploy.yml/badge.svg)
+**Worker URL:** [https://fahadwebsite.fahadshoukat.workers.dev](https://fahadwebsite.fahadshoukat.workers.dev)
 
-**Live Site:** [https://fahadshoukat.com](https://fahadshoukat.com)
+Pushes to `main` deploy with GitHub Actions (`cloudflare/wrangler-action`). The workflow needs two repository secrets:
 
-To enable GitHub Pages with custom domain:
-1. Go to your repository **Settings** → **Pages**
-2. Under **Source**, select **GitHub Actions**
-3. Under **Custom domain**, enter `fahadshoukat.com` and save
-4. Configure your DNS records:
-   - Add an A record pointing to GitHub Pages IPs: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - Or add a CNAME record pointing to `fahsho.github.io` (if using www subdomain)
-5. The workflow will automatically deploy on the next push to `main`
+- `CLOUDFLARE_ACCOUNT_ID`
+- `CLOUDFLARE_API_TOKEN` (Workers edit, scoped to this account)
 
-### Deploy on Vercel
+Local deploy, after `npx wrangler login`:
 
-Alternatively, you can deploy your Next.js app using the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build
+npx wrangler deploy
+```

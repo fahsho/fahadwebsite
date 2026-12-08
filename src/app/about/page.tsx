@@ -1,6 +1,7 @@
 import { Container } from "@/components/Container";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
+import { ContactForm } from "@/components/ContactForm";
 import Link from "next/link";
 
 export default function About() {
@@ -50,6 +51,8 @@ export default function About() {
               X
             </Link>
           </div>
+
+          <ContactForm />
         </section>
 
         {/* <section className="mt-24 max-w-3xl">
